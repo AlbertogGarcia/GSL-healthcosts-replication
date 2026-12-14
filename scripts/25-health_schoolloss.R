@@ -59,7 +59,7 @@ SLD_24 = 1673.504
 #### Load processed data
 #%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-scenario_pm_deltas <- read.csv("processed/scenario_pm_deltas_daily.csv", stringsAsFactors = FALSE) %>%
+scenario_pm_deltas <- read.csv("data/dust/scenario_pm_deltas_daily.csv", stringsAsFactors = FALSE) %>%
   mutate(date = as.Date(date)) %>%
   filter(scenario %in% relevant_scenarios)
 

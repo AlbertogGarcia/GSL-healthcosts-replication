@@ -58,7 +58,7 @@ n_years_storms = 6
 #%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 #1 Emissions scenarios by water-level
-scenario_pm_deltas <- read.csv("processed/scenario_pm_deltas_daily.csv", stringsAsFactors =  FALSE)%>%
+scenario_pm_deltas <- read.csv("data/dust/scenario_pm_deltas_daily.csv", stringsAsFactors =  FALSE)%>%
   filter(scenario %in% relevant_scenarios)
 
 #2 Population and incidence

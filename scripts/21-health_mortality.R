@@ -118,7 +118,7 @@ age_based_VSL_2024 <- read.csv("processed/age_based_VSL_2024.csv")%>%
 #%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 #1 Emissions scenarios by water-level
-scenario_pm_deltas <- read.csv("processed/scenario_pm_deltas_daily.csv", stringsAsFactors =  FALSE)%>%
+scenario_pm_deltas <- read.csv("data/dust/scenario_pm_deltas_daily.csv", stringsAsFactors =  FALSE)%>%
   mutate(date = as.Date(date)) %>%
   filter(scenario %in% all_scenarios)
 
