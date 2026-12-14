@@ -7,7 +7,7 @@ This repository is for users to replicate the results of Garcia et al. 2027 (In 
 
 ## Repository structure  
 
-In order to reproduce analyses, you must download the `data` folder at XX and add it to the repository.
+In order to reproduce analyses, you must download the `data` folder from 10.5281/zenodo.25205964 and add it to the repository.
 
 ```
 GSL-healthcosts-replication
