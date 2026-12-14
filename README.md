@@ -1,5 +1,5 @@
 # Health damages and unequal economic burdens of dust events from the shrinking Great Salt Lake
-This repository is for users to replicate the results of Garcia et al. 2027 (In XX): "Health damages and unequal economic burdens of dust events from the shrinking Great Salt Lake."
+This repository is for users to replicate the results of Garcia et al. 2027 (In PNAS): "Health damages and unequal economic burdens of dust events from the shrinking Great Salt Lake."
 
 > **Authors**: Alberto Garcia (albert.garcia@utah.edu), Sara Grineski, Derek Mallia
 
