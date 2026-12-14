@@ -315,9 +315,18 @@ bg_ref <- basemaps::basemap_terra(ext = utah_3857,
 #proj4string(e) <- "+proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs"
 
 utah_inset  <- tm_shape(bg_utah) + tm_rgb()+
-  tm_shape(bg_ref) + tm_rgb()+
+ # tm_shape(bg_ref) + tm_rgb()+
   tm_shape(utah.shp) + tm_borders(col = "black")+
+  tm_shape(GSL_rcl) + tm_fill("elevation",
+                                                   legend.show = FALSE,
+                              palette = c("#64a2d8", "#c4b3a2")
+  ) +
   tm_shape(e_bg) + tm_borders(lwd = 2, col = "red")+
+  # tm_credits("Utah", 
+  #            position = c("center", "bottom"), 
+  #            size = 2, 
+  #            fontface = "bold", 
+  #            col = "black") +
   tm_layout(legend.outside = FALSE,
             inner.margins = c(0,0,0,0),
             outer.margins = c(0,0,0,0),
