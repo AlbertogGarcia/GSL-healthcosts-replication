@@ -12,7 +12,7 @@ In order to reproduce analyses, you must download the `data` folder at XX and ad
 ```
 GSL-healthcosts-replication
   |__ data (need to download)
-  |__ scripts_R1
+  |__ scripts
   |__ code
   |__ figs_pdf
   |__ results
@@ -20,7 +20,7 @@ GSL-healthcosts-replication
 
 ## Software
 
-This analysis was performed in R. The scripts for reproducing the paper analysis can be found in `scripts_R1`.
+This analysis was performed in R. The scripts for reproducing the paper analysis can be found in `scripts`.
 
 ## License
 
@@ -29,7 +29,7 @@ The software code, data, and figures contained within this repository are made a
 ## Code scripts
 This section describes the code scripts developed to conduct this study. All code related to this study is available in the GitHub repository. The headings below represent folder names and paths.
 
-### scripts_R1/
+### scripts/
 `02-dataprep_mortality.R`
 prepares tract-by-age incidence data for mortality in the study region
 
