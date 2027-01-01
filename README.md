@@ -7,7 +7,7 @@ This repository is for users to replicate the results of Garcia et al. 2027 (In 
 
 ## Repository structure  
 
-In order to reproduce analyses, users should download the `data` folder from 10.5281/zenodo.25876096 and add it to the repository. They can access the following publicly available data at the linked sites: The 2023 five-year American Community Survey (https://data.census.gov/) and the Utah State Board of Education school attendance data (https://www.schools.utah.gov/datastatistics/reports).
+In order to reproduce analyses, users should download the `data` folder from 10.5281/zenodo.25205964 and add it to the repository. They can access the following publicly available data at the linked sites: The 2023 five-year American Community Survey (https://data.census.gov/) and the Utah State Board of Education school attendance data (https://www.schools.utah.gov/datastatistics/reports).
 
 ```
 GSL-healthcosts-replication
